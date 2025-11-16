@@ -1,0 +1,17 @@
+{
+  "name": "sprite-splitter",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "jimp": "^1.6.0",
+    "sharp": "^0.34.5"
+  }
+}
